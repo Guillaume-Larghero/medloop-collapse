@@ -1,0 +1,52 @@
+{
+  "aggregates": {
+    "main": {
+      "name": "main",
+      "n_anchors": 100,
+      "one_step_image_cos": 0.4245777979679406,
+      "attractor_image_cos_k100": 0.07074588623363524,
+      "boundedness_plateau_cos": 0.08421717786243843,
+      "boundedness_plateau_std": 0.13572310588937314,
+      "one_step_text_cos": 0.518832190670073,
+      "attractor_text_cos_k100": -0.028106939364224672,
+      "distinct_profiles_gt": 62,
+      "distinct_profiles_k100": 24,
+      "entropy_bits_gt": 5.64959697012252,
+      "entropy_bits_k100": 3.4077400136761584,
+      "top1_coverage_k100": 0.24,
+      "top5_coverage_k100": 0.75,
+      "within_mode_gt_match_k100": 0.01,
+      "within_mode_chance_k100": 0.0083,
+      "oov_attractor_fraction_k100": 0.18,
+      "dominant_oov_category_k100": "COPD/emphysema",
+      "dominant_oov_prevalence_k100": 0.08,
+      "bleu4_k100": 0.014987498674559528,
+      "recall_k100": 0.13713323713323713,
+      "jaccard_k100": 0.10187590187590187
+    },
+    "chexagent": {
+      "name": "chexagent",
+      "n_anchors": 100,
+      "one_step_image_cos": 0.4166230353713036,
+      "attractor_image_cos_k100": 0.10382828542031347,
+      "boundedness_plateau_cos": 0.10562376118148677,
+      "boundedness_plateau_std": 0.10469046233368956,
+      "one_step_text_cos": 0.539247864279896,
+      "attractor_text_cos_k100": 0.05660436336882412,
+      "distinct_profiles_gt": 62,
+      "distinct_profiles_k100": 27,
+      "entropy_bits_gt": 5.64959697012252,
+      "entropy_bits_k100": 3.886611863746449,
+      "top1_coverage_k100": 0.23,
+      "top5_coverage_k100": 0.62,
+      "within_mode_gt_match_k100": 0.04,
+      "within_mode_chance_k100": 0.024199999999999996,
+      "oov_attractor_fraction_k100": 0.01,
+      "dominant_oov_category_k100": "pulmonary fibrosis/ILD",
+      "dominant_oov_prevalence_k100": 0.01,
+      "bleu4_k100": 0.037523695966791865,
+      "recall_k100": 0.24074074074074073,
+      "jaccard_k100": 0.19278571428571428
+    }
+  }
+}

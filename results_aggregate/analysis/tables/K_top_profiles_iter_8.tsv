@@ -1,0 +1,31 @@
+rank	size	fraction	n_pathologies	profile
+1	114	0.2346	1	Cardiomegaly
+2	90	0.1852	0	No CheXpert label
+3	36	0.0741	2	Cardiomegaly+Support Devices
+4	31	0.0638	1	Support Devices
+5	20	0.0412	1	Pleural Effusion
+6	13	0.0267	2	Atelectasis+Support Devices
+7	13	0.0267	3	Atelectasis+Pleural Effusion+Support Devices
+8	10	0.0206	1	Pneumothorax
+9	9	0.0185	1	Fracture
+10	8	0.0165	2	Pneumothorax+Support Devices
+11	8	0.0165	1	Pleural Other
+12	7	0.0144	3	Atelectasis+Pneumothorax+Support Devices
+13	7	0.0144	1	Atelectasis
+14	7	0.0144	4	Atelectasis+Pleural Effusion+Pneumothorax+Support Devices
+15	6	0.0123	2	Pleural Effusion+Support Devices
+16	6	0.0123	1	No Finding
+17	5	0.0103	2	Atelectasis+Pleural Other
+18	5	0.0103	3	Lung Opacity+Pleural Effusion+Support Devices
+19	5	0.0103	2	Atelectasis+Pneumothorax
+20	3	0.0062	5	Atelectasis+Lung Opacity+Pleural Effusion+Pneumothorax+Support Devices
+21	3	0.0062	1	Lung Opacity
+22	3	0.0062	2	Lung Opacity+Support Devices
+23	2	0.0041	4	Atelectasis+Edema+Pleural Effusion+Support Devices
+24	2	0.0041	3	Pleural Effusion+Pneumothorax+Support Devices
+25	2	0.0041	2	Pleural Effusion+Pneumothorax
+26	2	0.0041	4	Edema+Lung Opacity+Pneumonia+Support Devices
+27	2	0.0041	2	Pleural Other+Support Devices
+28	2	0.0041	4	Lung Opacity+Pleural Effusion+Pneumonia+Support Devices
+29	2	0.0041	4	Cardiomegaly+Edema+Lung Opacity+Pneumonia
+30	2	0.0041	5	Atelectasis+Consolidation+Lung Opacity+Pleural Effusion+Support Devices

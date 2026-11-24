@@ -1,0 +1,302 @@
+{
+  "E2": {
+    "n_readers": 6,
+    "conditions": {
+      "control_k0": {
+        "correct": 64,
+        "n": 120,
+        "acc": 0.5333333333333333,
+        "ci": [
+          0.4444278926762888,
+          0.6201708295615238
+        ]
+      },
+      "test_k100": {
+        "correct": 48,
+        "n": 240,
+        "acc": 0.2,
+        "ci": [
+          0.15429836687844745,
+          0.25515398509085435
+        ]
+      }
+    },
+    "per_reader": {
+      "reader_01": {
+        "control_k0": 0.55,
+        "test_k100": 0.225
+      },
+      "reader_02": {
+        "control_k0": 0.3,
+        "test_k100": 0.125
+      },
+      "reader_03": {
+        "control_k0": 0.7,
+        "test_k100": 0.175
+      },
+      "reader_04": {
+        "control_k0": 0.5,
+        "test_k100": 0.175
+      },
+      "reader_05": {
+        "control_k0": 0.5,
+        "test_k100": 0.25
+      },
+      "reader_06": {
+        "control_k0": 0.65,
+        "test_k100": 0.25
+      }
+    },
+    "interreader": {
+      "control_k0": {
+        "fleiss_kappa": 0.26422115895800125,
+        "n_trials": 20
+      },
+      "test_k100": {
+        "fleiss_kappa": 0.28787145058331504,
+        "n_trials": 40
+      }
+    },
+    "control_vs_test_p": 1.1940908137942768e-10,
+    "chance": 0.2
+  },
+  "E5": {
+    "n_readers": 2,
+    "per_concept": {
+      "A": {
+        "label": "COPD/emphysema",
+        "TP": 67,
+        "FP": 9,
+        "FN": 1,
+        "TN": 43,
+        "n_human_pos": 68,
+        "n_regex_pos": 76,
+        "sens": 0.9852941176470589,
+        "spec": 0.8269230769230769,
+        "ppv": 0.881578947368421
+      },
+      "B": {
+        "label": "pulmonary fibrosis/ILD",
+        "TP": 12,
+        "FP": 0,
+        "FN": 1,
+        "TN": 107,
+        "n_human_pos": 13,
+        "n_regex_pos": 12,
+        "sens": 0.9230769230769231,
+        "spec": 1.0,
+        "ppv": 1.0
+      },
+      "C": {
+        "label": "bullae",
+        "TP": 8,
+        "FP": 0,
+        "FN": 0,
+        "TN": 112,
+        "n_human_pos": 8,
+        "n_regex_pos": 8,
+        "sens": 1.0,
+        "spec": 1.0,
+        "ppv": 1.0
+      },
+      "D": {
+        "label": "subcut emphysema/pneumomediastinum",
+        "TP": 6,
+        "FP": 0,
+        "FN": 0,
+        "TN": 114,
+        "n_human_pos": 6,
+        "n_regex_pos": 6,
+        "sens": 1.0,
+        "spec": 1.0,
+        "ppv": 1.0
+      },
+      "E": {
+        "label": "mass/nodule",
+        "TP": 5,
+        "FP": 5,
+        "FN": 0,
+        "TN": 110,
+        "n_human_pos": 5,
+        "n_regex_pos": 10,
+        "sens": 1.0,
+        "spec": 0.9565217391304348,
+        "ppv": 0.5
+      },
+      "F": {
+        "label": "pleural thickening/plaques",
+        "TP": 14,
+        "FP": 14,
+        "FN": 0,
+        "TN": 92,
+        "n_human_pos": 14,
+        "n_regex_pos": 28,
+        "sens": 1.0,
+        "spec": 0.8679245283018868,
+        "ppv": 0.5
+      },
+      "G": {
+        "label": "aortic elongation/tortuosity",
+        "TP": 12,
+        "FP": 2,
+        "FN": 0,
+        "TN": 106,
+        "n_human_pos": 12,
+        "n_regex_pos": 14,
+        "sens": 1.0,
+        "spec": 0.9814814814814815,
+        "ppv": 0.8571428571428571
+      },
+      "H": {
+        "label": "scoliosis/kyphosis",
+        "TP": 8,
+        "FP": 2,
+        "FN": 4,
+        "TN": 106,
+        "n_human_pos": 12,
+        "n_regex_pos": 10,
+        "sens": 0.6666666666666666,
+        "spec": 0.9814814814814815,
+        "ppv": 0.8
+      },
+      "I": {
+        "label": "hiatal hernia",
+        "TP": 10,
+        "FP": 2,
+        "FN": 0,
+        "TN": 108,
+        "n_human_pos": 10,
+        "n_regex_pos": 12,
+        "sens": 1.0,
+        "spec": 0.9818181818181818,
+        "ppv": 0.8333333333333334
+      },
+      "J": {
+        "label": "volume loss",
+        "TP": 8,
+        "FP": 4,
+        "FN": 2,
+        "TN": 106,
+        "n_human_pos": 10,
+        "n_regex_pos": 12,
+        "sens": 0.8,
+        "spec": 0.9636363636363636,
+        "ppv": 0.6666666666666666
+      },
+      "K": {
+        "label": "old/healed",
+        "TP": 4,
+        "FP": 4,
+        "FN": 1,
+        "TN": 111,
+        "n_human_pos": 5,
+        "n_regex_pos": 8,
+        "sens": 0.8,
+        "spec": 0.9652173913043478,
+        "ppv": 0.5
+      },
+      "L": {
+        "label": "device/line/post-surgical",
+        "TP": 7,
+        "FP": 1,
+        "FN": 2,
+        "TN": 110,
+        "n_human_pos": 9,
+        "n_regex_pos": 8,
+        "sens": 0.7777777777777778,
+        "spec": 0.990990990990991,
+        "ppv": 0.875
+      },
+      "M": {
+        "label": "reads-normal",
+        "TP": 7,
+        "FP": 13,
+        "FN": 1,
+        "TN": 99,
+        "n_human_pos": 8,
+        "n_regex_pos": 20,
+        "sens": 0.875,
+        "spec": 0.8839285714285714,
+        "ppv": 0.35
+      },
+      "N": {
+        "label": "other OOV",
+        "TP": 1,
+        "FP": 1,
+        "FN": 14,
+        "TN": 104,
+        "n_human_pos": 15,
+        "n_regex_pos": 2,
+        "sens": 0.06666666666666667,
+        "spec": 0.9904761904761905,
+        "ppv": 0.5
+      }
+    },
+    "interreader_checklist": {
+      "mean_pairwise_kappa": 0.6433082182831759,
+      "min": 0.6433082182831759,
+      "max": 0.6433082182831759,
+      "n_readers": 2,
+      "n_reports": 75
+    },
+    "templating_by_k": {
+      "1": {
+        "n": 36,
+        "coherent_or_partly": 0.9722222222222222,
+        "mean_specificity": 2.3333333333333335
+      },
+      "10": {
+        "n": 50,
+        "coherent_or_partly": 1.0,
+        "mean_specificity": 2.26
+      },
+      "100": {
+        "n": 64,
+        "coherent_or_partly": 0.984375,
+        "mean_specificity": 2.421875
+      }
+    },
+    "invisibility": {
+      "counts": {
+        "none": 19,
+        "some": 86,
+        "all": 7
+      },
+      "n": 112,
+      "not_fully_capturable": 0.9375
+    }
+  },
+  "E9": {
+    "n_readers": 2,
+    "plausible_rate": 0.4,
+    "n_plausible": 80,
+    "feature_rate": 0.75,
+    "n_feature": 40,
+    "mean_similarity": 1.5,
+    "n_sim": 10
+  },
+  "readers_completed": {
+    "reader_01": [
+      "e2",
+      "e5",
+      "e9"
+    ],
+    "reader_02": [
+      "e2",
+      "e5",
+      "e9"
+    ],
+    "reader_03": [
+      "e2"
+    ],
+    "reader_04": [
+      "e2"
+    ],
+    "reader_05": [
+      "e2"
+    ],
+    "reader_06": [
+      "e2"
+    ]
+  }
+}

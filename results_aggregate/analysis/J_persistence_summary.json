@@ -1,0 +1,38 @@
+{
+  "args": {
+    "main_dir": "$RESULTS_DIR/chexgen_long",
+    "out_dir": "$ANALYSIS_DIR",
+    "k_nn": 10,
+    "mipd_max": 2000,
+    "lags": [
+      1,
+      2,
+      3,
+      5
+    ]
+  },
+  "image": {
+    "step_size_iter_K": 0.2508710026741028,
+    "mipd_iter_K": 0.656394898891449,
+    "step_to_mipd_ratio_iter_K": 0.3821952350601531,
+    "step_to_mipd_ratio_late": 0.3808279957668762,
+    "autocorr_lag_1_late": 0.7423417170842489,
+    "autocorr_lag_5_mean": 0.6056615946193536,
+    "random_pair_baseline": 0.14149582386016846,
+    "knn_jaccard_late": 0.1251346691569453,
+    "knn_jaccard_random_baseline": 0.004651162790697674,
+    "knn_jaccard_normalized_late": 0.12104651340534223
+  },
+  "text": {
+    "step_size_iter_K": 0.2434263527393341,
+    "mipd_iter_K": 0.7384469509124756,
+    "step_to_mipd_ratio_iter_K": 0.3296463644931296,
+    "step_to_mipd_ratio_late": 0.3200183286348145,
+    "autocorr_lag_1_late": 0.758472204208374,
+    "autocorr_lag_5_mean": 0.5617713672108948,
+    "random_pair_baseline": 0.06756767630577087,
+    "knn_jaccard_late": 0.10444124386595381,
+    "knn_jaccard_random_baseline": 0.004651162790697674,
+    "knn_jaccard_normalized_late": 0.10025638986532742
+  }
+}

@@ -1,0 +1,60 @@
+{
+ "n_studies": 1081,
+ "source": "$RESULTS_DIR/chexgen_long",
+ "per_k": {
+  "0": {
+   "exact": {
+    "distinct": 1045,
+    "n_in_shared_strings": 64,
+    "frac_shared": 0.05920444033302498,
+    "n_shared_strings": 28,
+    "largest_group": 4,
+    "n_empty": 0
+   },
+   "normalised": {
+    "distinct": 1045,
+    "n_in_shared_strings": 64,
+    "frac_shared": 0.05920444033302498,
+    "n_shared_strings": 28,
+    "largest_group": 4,
+    "n_empty": 0
+   }
+  },
+  "10": {
+   "exact": {
+    "distinct": 772,
+    "n_in_shared_strings": 380,
+    "frac_shared": 0.3515263644773358,
+    "n_shared_strings": 71,
+    "largest_group": 47,
+    "n_empty": 0
+   },
+   "normalised": {
+    "distinct": 772,
+    "n_in_shared_strings": 380,
+    "frac_shared": 0.3515263644773358,
+    "n_shared_strings": 71,
+    "largest_group": 47,
+    "n_empty": 0
+   }
+  },
+  "100": {
+   "exact": {
+    "distinct": 639,
+    "n_in_shared_strings": 528,
+    "frac_shared": 0.4884366327474561,
+    "n_shared_strings": 86,
+    "largest_group": 58,
+    "n_empty": 0
+   },
+   "normalised": {
+    "distinct": 639,
+    "n_in_shared_strings": 528,
+    "frac_shared": 0.4884366327474561,
+    "n_shared_strings": 86,
+    "largest_group": 58,
+    "n_empty": 0
+   }
+  }
+ }
+}

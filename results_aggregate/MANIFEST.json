@@ -1,0 +1,302 @@
+[
+ {
+  "path": "analysis/G_surface_form_summary.json",
+  "md5": "a23a659f89cf1a0c1b871008e78fe9b4",
+  "produced_by": "analysis/surface_form.py",
+  "note": "1,081 studies"
+ },
+ {
+  "path": "analysis/I_geometry_summary.json",
+  "md5": "cb483ce740e454a2ff0368438b2a9652",
+  "produced_by": "analysis/knn_alignment.py",
+  "note": ""
+ },
+ {
+  "path": "analysis/J_persistence_summary.json",
+  "md5": "b06d9095c6821b1ab13d53aa7cb1fe2a",
+  "produced_by": "analysis/persistence.py",
+  "note": "1,081 studies"
+ },
+ {
+  "path": "analysis/analysis_results.json",
+  "md5": "f80d1c92f17b98723ef7efb566d8bae8",
+  "produced_by": "analysis/dynamics.py (blocks A-F)",
+  "note": ""
+ },
+ {
+  "path": "analysis/block_K_results.json",
+  "md5": "0a76edcf6a918133cb168bfce3e88f4a",
+  "produced_by": "analysis/profiles.py",
+  "note": "per-iteration generated-report excerpts (`empty_breakdown.examples`) are not included"
+ },
+ {
+  "path": "analysis/duplicate_reports.json",
+  "md5": "ecba6bee8fe2f9c679df254535a5b1c4",
+  "produced_by": "analysis/duplicate_reports.py",
+  "note": "counts only"
+ },
+ {
+  "path": "analysis/identity_retrieval/biomedclip/identity_retrieval.json",
+  "md5": "1c44dfeeae8881601e496fa09c8a35c3",
+  "produced_by": "analysis/identity.py",
+  "note": ""
+ },
+ {
+  "path": "analysis/identity_retrieval/biomedclip/identity_retrieval_per_k.csv",
+  "md5": "eed3d6e5f563c596054f99bfe17c7d9d",
+  "produced_by": "analysis/identity.py",
+  "note": ""
+ },
+ {
+  "path": "analysis/identity_retrieval/chexagent/identity_retrieval.json",
+  "md5": "948b331fb5ea14c4f382efb4d743f43d",
+  "produced_by": "analysis/identity.py",
+  "note": ""
+ },
+ {
+  "path": "analysis/identity_retrieval/chexagent/identity_retrieval_per_k.csv",
+  "md5": "97f5f17953554021dfb88c192e7f6dea",
+  "produced_by": "analysis/identity.py",
+  "note": ""
+ },
+ {
+  "path": "analysis/identity_retrieval/main/identity_retrieval.json",
+  "md5": "3c6c2c55a8741e29accd16322adfd5d5",
+  "produced_by": "analysis/identity.py",
+  "note": ""
+ },
+ {
+  "path": "analysis/identity_retrieval/main/identity_retrieval_per_k.csv",
+  "md5": "a93bf9d728e81406bef71848c2c695ce",
+  "produced_by": "analysis/identity.py",
+  "note": ""
+ },
+ {
+  "path": "analysis/identity_retrieval/shared100/identity_retrieval.json",
+  "md5": "e56eefebd00dc8030df82b1317859b8b",
+  "produced_by": "analysis/identity.py",
+  "note": ""
+ },
+ {
+  "path": "analysis/identity_retrieval/shared100/identity_retrieval_per_k.csv",
+  "md5": "15e54595e9df6e32f34fa61b0b0a2145",
+  "produced_by": "analysis/identity.py",
+  "note": ""
+ },
+ {
+  "path": "analysis/long_horizon_results.json",
+  "md5": "3fc7f2718231903303701c8456ba7e04",
+  "produced_by": "analysis/long_horizon.py",
+  "note": ""
+ },
+ {
+  "path": "analysis/lyapunov_synthetic.json",
+  "md5": "c93edddb36a845bcf3db08ecc2058b5b",
+  "produced_by": "analysis/lyapunov_synthetic.py",
+  "note": ""
+ },
+ {
+  "path": "analysis/mi_calibration.json",
+  "md5": "4607bd7b1b02a0d3c8fb1673586e2cdf",
+  "produced_by": "analysis/mi_calibration.py",
+  "note": ""
+ },
+ {
+  "path": "analysis/reader_study/per_reader.csv",
+  "md5": "32aec7b6240c7d8b51b6bacb59a31d4b",
+  "produced_by": "reader_study/analyze.py",
+  "note": "readers as reader_01..06"
+ },
+ {
+  "path": "analysis/reader_study/results.json",
+  "md5": "58c49be85df63e4261dd838f2be81c25",
+  "produced_by": "reader_study/analyze.py",
+  "note": "readers as reader_01..06"
+ },
+ {
+  "path": "analysis/second_pair/second_pair.json",
+  "md5": "006b493ab15532a6393973204b0e6e14",
+  "produced_by": "analysis/second_pair.py",
+  "note": "main loop and CheXagent-2-3b loop on the 100 anchors"
+ },
+ {
+  "path": "analysis/tables/K_empty_class_breakdown.tsv",
+  "md5": "b9a4ddbc30828b24f52e2638bd98410d",
+  "produced_by": "analysis/profiles.py",
+  "note": "counts and CheXpert label names only; the recurring-wording table (Table S7) is not included"
+ },
+ {
+  "path": "analysis/tables/K_empty_oov_any_match.tsv",
+  "md5": "0738523765eda81e54106ce8d41764f7",
+  "produced_by": "analysis/profiles.py",
+  "note": "counts and CheXpert label names only; the recurring-wording table (Table S7) is not included"
+ },
+ {
+  "path": "analysis/tables/K_top_profiles_GT.tsv",
+  "md5": "4452778040861a37d7845e570bcbdd7e",
+  "produced_by": "analysis/profiles.py",
+  "note": "counts and CheXpert label names only; the recurring-wording table (Table S7) is not included"
+ },
+ {
+  "path": "analysis/tables/K_top_profiles_iter_0.tsv",
+  "md5": "9593f93b8a194953e02124c74fda7d91",
+  "produced_by": "analysis/profiles.py",
+  "note": "counts and CheXpert label names only; the recurring-wording table (Table S7) is not included"
+ },
+ {
+  "path": "analysis/tables/K_top_profiles_iter_1.tsv",
+  "md5": "8bcc32ce8316181af18e2e2df4ec7955",
+  "produced_by": "analysis/profiles.py",
+  "note": "counts and CheXpert label names only; the recurring-wording table (Table S7) is not included"
+ },
+ {
+  "path": "analysis/tables/K_top_profiles_iter_10.tsv",
+  "md5": "28e612c129f037fe2ed27b5e7c352aa1",
+  "produced_by": "analysis/profiles.py",
+  "note": "counts and CheXpert label names only; the recurring-wording table (Table S7) is not included"
+ },
+ {
+  "path": "analysis/tables/K_top_profiles_iter_100.tsv",
+  "md5": "49f0c64f78a3b13cc81ada8e9f3cfc8f",
+  "produced_by": "analysis/profiles.py",
+  "note": "counts and CheXpert label names only; the recurring-wording table (Table S7) is not included"
+ },
+ {
+  "path": "analysis/tables/K_top_profiles_iter_15.tsv",
+  "md5": "95402472f50954f8abf179e4579761c2",
+  "produced_by": "analysis/profiles.py",
+  "note": "counts and CheXpert label names only; the recurring-wording table (Table S7) is not included"
+ },
+ {
+  "path": "analysis/tables/K_top_profiles_iter_2.tsv",
+  "md5": "662219ea60942414e9f8e7825000d398",
+  "produced_by": "analysis/profiles.py",
+  "note": "counts and CheXpert label names only; the recurring-wording table (Table S7) is not included"
+ },
+ {
+  "path": "analysis/tables/K_top_profiles_iter_20.tsv",
+  "md5": "1a014df1dc528b36623738c3af7d01ff",
+  "produced_by": "analysis/profiles.py",
+  "note": "counts and CheXpert label names only; the recurring-wording table (Table S7) is not included"
+ },
+ {
+  "path": "analysis/tables/K_top_profiles_iter_25.tsv",
+  "md5": "46a17a53bc879846eb0c1e2cb2453474",
+  "produced_by": "analysis/profiles.py",
+  "note": "counts and CheXpert label names only; the recurring-wording table (Table S7) is not included"
+ },
+ {
+  "path": "analysis/tables/K_top_profiles_iter_3.tsv",
+  "md5": "04936e67eef5522d72896f7ab735cb2e",
+  "produced_by": "analysis/profiles.py",
+  "note": "counts and CheXpert label names only; the recurring-wording table (Table S7) is not included"
+ },
+ {
+  "path": "analysis/tables/K_top_profiles_iter_30.tsv",
+  "md5": "1069fc13051ebf0559c839c3ea84f070",
+  "produced_by": "analysis/profiles.py",
+  "note": "counts and CheXpert label names only; the recurring-wording table (Table S7) is not included"
+ },
+ {
+  "path": "analysis/tables/K_top_profiles_iter_35.tsv",
+  "md5": "26400c69cb9a58990cf8fd675b5027c9",
+  "produced_by": "analysis/profiles.py",
+  "note": "counts and CheXpert label names only; the recurring-wording table (Table S7) is not included"
+ },
+ {
+  "path": "analysis/tables/K_top_profiles_iter_40.tsv",
+  "md5": "a82c6b0c096b0a4a987d9927a296aa8d",
+  "produced_by": "analysis/profiles.py",
+  "note": "counts and CheXpert label names only; the recurring-wording table (Table S7) is not included"
+ },
+ {
+  "path": "analysis/tables/K_top_profiles_iter_45.tsv",
+  "md5": "f203a6434aadea04f85c94bbaec0b441",
+  "produced_by": "analysis/profiles.py",
+  "note": "counts and CheXpert label names only; the recurring-wording table (Table S7) is not included"
+ },
+ {
+  "path": "analysis/tables/K_top_profiles_iter_5.tsv",
+  "md5": "57d58d4308827fc3aaa27e024d3f6324",
+  "produced_by": "analysis/profiles.py",
+  "note": "counts and CheXpert label names only; the recurring-wording table (Table S7) is not included"
+ },
+ {
+  "path": "analysis/tables/K_top_profiles_iter_50.tsv",
+  "md5": "673a94b8243a41402b9ec09870742849",
+  "produced_by": "analysis/profiles.py",
+  "note": "counts and CheXpert label names only; the recurring-wording table (Table S7) is not included"
+ },
+ {
+  "path": "analysis/tables/K_top_profiles_iter_55.tsv",
+  "md5": "ada6a43a5451c49c085778c835fe6d4c",
+  "produced_by": "analysis/profiles.py",
+  "note": "counts and CheXpert label names only; the recurring-wording table (Table S7) is not included"
+ },
+ {
+  "path": "analysis/tables/K_top_profiles_iter_60.tsv",
+  "md5": "de60221186baca5702cc3b8d22937053",
+  "produced_by": "analysis/profiles.py",
+  "note": "counts and CheXpert label names only; the recurring-wording table (Table S7) is not included"
+ },
+ {
+  "path": "analysis/tables/K_top_profiles_iter_65.tsv",
+  "md5": "5dd8a0d13b44a0e8d7f8dc6130d6319b",
+  "produced_by": "analysis/profiles.py",
+  "note": "counts and CheXpert label names only; the recurring-wording table (Table S7) is not included"
+ },
+ {
+  "path": "analysis/tables/K_top_profiles_iter_70.tsv",
+  "md5": "a96cff223800372b184438fa09504241",
+  "produced_by": "analysis/profiles.py",
+  "note": "counts and CheXpert label names only; the recurring-wording table (Table S7) is not included"
+ },
+ {
+  "path": "analysis/tables/K_top_profiles_iter_75.tsv",
+  "md5": "c0bbd7ef37f7f7eb3d68d651976dcfb0",
+  "produced_by": "analysis/profiles.py",
+  "note": "counts and CheXpert label names only; the recurring-wording table (Table S7) is not included"
+ },
+ {
+  "path": "analysis/tables/K_top_profiles_iter_8.tsv",
+  "md5": "7ff6a8e33f4bb97366eb9726bd0620f9",
+  "produced_by": "analysis/profiles.py",
+  "note": "counts and CheXpert label names only; the recurring-wording table (Table S7) is not included"
+ },
+ {
+  "path": "analysis/tables/K_top_profiles_iter_80.tsv",
+  "md5": "36fb99eaa52e5457adf773fcfe5aae98",
+  "produced_by": "analysis/profiles.py",
+  "note": "counts and CheXpert label names only; the recurring-wording table (Table S7) is not included"
+ },
+ {
+  "path": "analysis/tables/K_top_profiles_iter_85.tsv",
+  "md5": "b834a7bc5d2cba278afc7992418a1c1f",
+  "produced_by": "analysis/profiles.py",
+  "note": "counts and CheXpert label names only; the recurring-wording table (Table S7) is not included"
+ },
+ {
+  "path": "analysis/tables/K_top_profiles_iter_90.tsv",
+  "md5": "875d459817733db42aec45b2969e468b",
+  "produced_by": "analysis/profiles.py",
+  "note": "counts and CheXpert label names only; the recurring-wording table (Table S7) is not included"
+ },
+ {
+  "path": "analysis/tables/K_top_profiles_iter_95.tsv",
+  "md5": "b4ed2171d76f151651eff0ea5b63e7de",
+  "produced_by": "analysis/profiles.py",
+  "note": "counts and CheXpert label names only; the recurring-wording table (Table S7) is not included"
+ },
+ {
+  "path": "results/chexgen_cfg_sweep/sweep_summary.json",
+  "md5": "74ca6926a44f1275b44014de73012dd7",
+  "produced_by": "loop/run_loop.py --sweep_summary",
+  "note": "per-trajectory report text and image paths are not included"
+ },
+ {
+  "path": "results/chexgen_step_sweep/sweep_summary.json",
+  "md5": "a823349fbc6c2b92ae902d939387a62f",
+  "produced_by": "loop/run_loop.py --sweep_summary",
+  "note": "per-trajectory report text and image paths are not included"
+ }
+]

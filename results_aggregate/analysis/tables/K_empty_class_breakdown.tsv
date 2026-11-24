@@ -1,0 +1,96 @@
+iter	category	count	frac_of_empty	frac_of_cohort
+0	explicit-normal (CheXpert miss)	19	0.6552	0.0176
+0	other-unclassified	5	0.1724	0.0046
+0	pulmonary fibrosis/ILD	2	0.0690	0.0019
+0	scoliosis/kyphosis	1	0.0345	0.0009
+0	hiatal hernia	1	0.0345	0.0009
+0	mass/nodule (likely Lung Lesion miss)	1	0.0345	0.0009
+1	explicit-normal (CheXpert miss)	30	0.3797	0.0278
+1	COPD/emphysema	19	0.2405	0.0176
+1	other-unclassified	11	0.1392	0.0102
+1	mass/nodule (likely Lung Lesion miss)	5	0.0633	0.0046
+1	aortic elongation/tortuosity	4	0.0506	0.0037
+1	pulmonary fibrosis/ILD	3	0.0380	0.0028
+1	hiatal hernia	2	0.0253	0.0019
+1	metastatic disease/multiple nodules	1	0.0127	0.0009
+1	pleural thickening/plaques	1	0.0127	0.0009
+1	volume loss	1	0.0127	0.0009
+1	scoliosis/kyphosis	1	0.0127	0.0009
+1	calcified granuloma (old)	1	0.0127	0.0009
+5	COPD/emphysema	52	0.3662	0.0481
+5	explicit-normal (CheXpert miss)	39	0.2746	0.0361
+5	pulmonary fibrosis/ILD	19	0.1338	0.0176
+5	other-unclassified	16	0.1127	0.0148
+5	scoliosis/kyphosis	7	0.0493	0.0065
+5	pleural thickening/plaques	3	0.0211	0.0028
+5	aortic elongation/tortuosity	2	0.0141	0.0019
+5	sternotomy/post-surgical (likely SD miss)	2	0.0141	0.0019
+5	metastatic disease/multiple nodules	2	0.0141	0.0019
+10	COPD/emphysema	90	0.4639	0.0833
+10	explicit-normal (CheXpert miss)	36	0.1856	0.0333
+10	pulmonary fibrosis/ILD	23	0.1186	0.0213
+10	scoliosis/kyphosis	13	0.0670	0.0120
+10	other-unclassified	13	0.0670	0.0120
+10	aortic elongation/tortuosity	7	0.0361	0.0065
+10	metastatic disease/multiple nodules	4	0.0206	0.0037
+10	sternotomy/post-surgical (likely SD miss)	3	0.0155	0.0028
+10	hiatal hernia	2	0.0103	0.0019
+10	pleural thickening/plaques	1	0.0052	0.0009
+10	bullae	1	0.0052	0.0009
+10	mass/nodule (likely Lung Lesion miss)	1	0.0052	0.0009
+20	COPD/emphysema	96	0.4305	0.0888
+20	pulmonary fibrosis/ILD	53	0.2377	0.0490
+20	explicit-normal (CheXpert miss)	32	0.1435	0.0296
+20	other-unclassified	14	0.0628	0.0130
+20	metastatic disease/multiple nodules	6	0.0269	0.0056
+20	aortic elongation/tortuosity	6	0.0269	0.0056
+20	scoliosis/kyphosis	6	0.0269	0.0056
+20	mass/nodule (likely Lung Lesion miss)	3	0.0135	0.0028
+20	hiatal hernia	2	0.0090	0.0019
+20	bullae	2	0.0090	0.0019
+20	pleural thickening/plaques	2	0.0090	0.0019
+20	sternotomy/post-surgical (likely SD miss)	1	0.0045	0.0009
+30	COPD/emphysema	158	0.5830	0.1462
+30	pulmonary fibrosis/ILD	42	0.1550	0.0389
+30	explicit-normal (CheXpert miss)	25	0.0923	0.0231
+30	other-unclassified	19	0.0701	0.0176
+30	metastatic disease/multiple nodules	6	0.0221	0.0056
+30	mass/nodule (likely Lung Lesion miss)	5	0.0185	0.0046
+30	aortic elongation/tortuosity	4	0.0148	0.0037
+30	scoliosis/kyphosis	4	0.0148	0.0037
+30	sternotomy/post-surgical (likely SD miss)	3	0.0111	0.0028
+30	pleural thickening/plaques	3	0.0111	0.0028
+30	calcified granuloma (old)	2	0.0074	0.0019
+50	COPD/emphysema	112	0.4978	0.1036
+50	explicit-normal (CheXpert miss)	33	0.1467	0.0305
+50	pulmonary fibrosis/ILD	27	0.1200	0.0250
+50	other-unclassified	14	0.0622	0.0130
+50	metastatic disease/multiple nodules	12	0.0533	0.0111
+50	scoliosis/kyphosis	6	0.0267	0.0056
+50	aortic elongation/tortuosity	6	0.0267	0.0056
+50	mass/nodule (likely Lung Lesion miss)	5	0.0222	0.0046
+50	pleural thickening/plaques	4	0.0178	0.0037
+50	sternotomy/post-surgical (likely SD miss)	3	0.0133	0.0028
+50	hiatal hernia	2	0.0089	0.0019
+50	calcified granuloma (old)	1	0.0044	0.0009
+70	COPD/emphysema	144	0.5373	0.1332
+70	pulmonary fibrosis/ILD	50	0.1866	0.0463
+70	explicit-normal (CheXpert miss)	24	0.0896	0.0222
+70	other-unclassified	15	0.0560	0.0139
+70	scoliosis/kyphosis	12	0.0448	0.0111
+70	metastatic disease/multiple nodules	10	0.0373	0.0093
+70	hiatal hernia	5	0.0187	0.0046
+70	mass/nodule (likely Lung Lesion miss)	4	0.0149	0.0037
+70	aortic elongation/tortuosity	2	0.0075	0.0019
+70	pleural thickening/plaques	1	0.0037	0.0009
+70	bullae	1	0.0037	0.0009
+100	COPD/emphysema	136	0.5132	0.1258
+100	pulmonary fibrosis/ILD	44	0.1660	0.0407
+100	explicit-normal (CheXpert miss)	30	0.1132	0.0278
+100	metastatic disease/multiple nodules	16	0.0604	0.0148
+100	other-unclassified	14	0.0528	0.0130
+100	scoliosis/kyphosis	13	0.0491	0.0120
+100	pleural thickening/plaques	6	0.0226	0.0056
+100	hiatal hernia	2	0.0075	0.0019
+100	mass/nodule (likely Lung Lesion miss)	2	0.0075	0.0019
+100	aortic elongation/tortuosity	2	0.0075	0.0019

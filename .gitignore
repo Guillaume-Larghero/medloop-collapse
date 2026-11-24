@@ -1,0 +1,66 @@
+# Run outputs, MIMIC-CXR-derived files, model weights, logs, reader workbooks and credentials are not committed.
+
+# run outputs and MIMIC-CXR-derived files
+results/
+*.csv
+*.tsv
+*.npy
+*.npz
+*.png
+*.jpg
+*.jpeg
+*.dcm
+*.pdf
+findings_iter_*.txt
+gt_findings.txt
+metrics.json
+summary.json
+block_K_results*.json
+K_empty_examples*
+
+# regenerated outputs (reproduce.sh, make_tables default)
+out/
+tables/out/
+
+# caches
+__pycache__/
+*.pyc
+cache/
+.cache/
+*.pkl
+
+# model weights
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.bin
+weights/
+checkpoints/
+models/
+
+# logs
+logs/*
+*.log
+*.out
+*.err
+events.out.tfevents.*
+
+# reader-study workbooks and packets
+*.xlsx
+*.xls
+packet/
+*.zip
+
+# credentials
+*token*.txt
+*.token
+.env
+*.key
+*.pem
+
+# exceptions (after the patterns they override)
+!logs/.gitkeep
+!docs/fig1.png
+!results_aggregate/
+!results_aggregate/**

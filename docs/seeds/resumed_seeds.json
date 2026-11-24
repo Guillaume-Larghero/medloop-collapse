@@ -1,0 +1,132 @@
+{
+ "description": "Seeds of the 7 resumed trajectories of the main run (docs/RUN_NOTES.md, seed regime C). k in ranges.main: first-stage seed + k; ranges.long_sha: sha256_seed + k; ranges.resume_42pk: 42 + k. first_k_generated_by_resume = k_r (the resume job's input at k_r was the k = 10 image when k_r > 11).",
+ "studies": {
+  "53907259": {
+   "first_k_generated_by_resume": 36,
+   "chexgen_main_base_seed": 2068704569,
+   "sha256_seed": 2068704569,
+   "ranges": {
+    "main": [
+     0,
+     10
+    ],
+    "long_sha": [
+     11,
+     35
+    ],
+    "resume_42pk": [
+     36,
+     100
+    ]
+   }
+  },
+  "54023727": {
+   "first_k_generated_by_resume": 38,
+   "chexgen_main_base_seed": 1158758262,
+   "sha256_seed": 1158758262,
+   "ranges": {
+    "main": [
+     0,
+     10
+    ],
+    "long_sha": [
+     11,
+     37
+    ],
+    "resume_42pk": [
+     38,
+     100
+    ]
+   }
+  },
+  "54043642": {
+   "first_k_generated_by_resume": 11,
+   "chexgen_main_base_seed": 1708431060,
+   "sha256_seed": 1708431060,
+   "ranges": {
+    "main": [
+     0,
+     10
+    ],
+    "long_sha": null,
+    "resume_42pk": [
+     11,
+     100
+    ]
+   }
+  },
+  "54151404": {
+   "first_k_generated_by_resume": 48,
+   "chexgen_main_base_seed": 2016358886,
+   "sha256_seed": 2016358886,
+   "ranges": {
+    "main": [
+     0,
+     10
+    ],
+    "long_sha": [
+     11,
+     47
+    ],
+    "resume_42pk": [
+     48,
+     100
+    ]
+   }
+  },
+  "54870443": {
+   "first_k_generated_by_resume": 59,
+   "chexgen_main_base_seed": 68042,
+   "sha256_seed": 144659405,
+   "ranges": {
+    "main": [
+     0,
+     10
+    ],
+    "long_sha": [
+     11,
+     58
+    ],
+    "resume_42pk": [
+     59,
+     100
+    ]
+   }
+  },
+  "55303241": {
+   "first_k_generated_by_resume": 53,
+   "chexgen_main_base_seed": 407242351,
+   "sha256_seed": 407242351,
+   "ranges": {
+    "main": [
+     0,
+     10
+    ],
+    "long_sha": [
+     11,
+     52
+    ],
+    "resume_42pk": [
+     53,
+     100
+    ]
+   }
+  },
+  "55303396": {
+   "first_k_generated_by_resume": 11,
+   "chexgen_main_base_seed": 1369489481,
+   "sha256_seed": 1369489481,
+   "ranges": {
+    "main": [
+     0,
+     10
+    ],
+    "long_sha": null,
+    "resume_42pk": [
+     11,
+     100
+    ]
+   }
+  }
+ }
+}

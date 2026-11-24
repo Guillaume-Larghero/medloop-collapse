@@ -1,0 +1,32 @@
+{
+  "args": {
+    "main_dir": "$RESULTS_DIR/chexgen_long",
+    "ref_dir": "$REF_EMB_DIR",
+    "out_dir": "$ANALYSIS_DIR",
+    "k_nn": 10,
+    "mipd_max": 2000,
+    "align_max": 1000
+  },
+  "image": {
+    "knn_iter_0": 0.1940247118473053,
+    "knn_iter_K": 0.1751151978969574,
+    "knn_change": -0.0189095139503479,
+    "mipd_iter_0": 0.8603472113609314,
+    "mipd_iter_K": 0.6563949584960938,
+    "mipd_change": -0.20395225286483765,
+    "align_iter_1": 0.01052448432892561,
+    "align_iter_K": 0.004464123398065567,
+    "align_mean_over_run": 0.004824045140994712
+  },
+  "text": {
+    "knn_iter_0": 0.13304561376571655,
+    "knn_iter_K": 0.18382549285888672,
+    "knn_change": 0.050779879093170166,
+    "mipd_iter_0": 0.9268754124641418,
+    "mipd_iter_K": 0.7384469509124756,
+    "mipd_change": -0.18842846155166626,
+    "align_iter_1": 0.032956574112176895,
+    "align_iter_K": 0.0007367460639216006,
+    "align_mean_over_run": 0.0012779868166671803
+  }
+}

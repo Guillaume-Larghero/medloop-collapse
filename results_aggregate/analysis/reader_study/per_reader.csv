@@ -1,0 +1,7 @@
+reader,tasks,e2_control_acc,e2_test_acc
+reader_01,e2+e5+e9,0.55,0.23
+reader_02,e2+e5+e9,0.30,0.12
+reader_03,e2,0.70,0.17
+reader_04,e2,0.50,0.17
+reader_05,e2,0.50,0.25
+reader_06,e2,0.65,0.25
